@@ -15,7 +15,7 @@ There are two main modes of crypta:
 
 To open the python shell: ```python3 crypta.py```
 To encrypt a string directly from the command line you can type: ``` python3 crypta.py -e "message here" ```
-To decrypt a string type: ``` python3 crypta.py -d "message here" [key]
+To decrypt a string type: ``` python3 crypta.py -d "[message here]" [key]
 
 
 
